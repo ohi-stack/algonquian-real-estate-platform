@@ -105,12 +105,12 @@
         "algq-pipeline-crm"
       ],
       "expected_entry_file": "algq-mao-engine.php",
-      "source_version": "2.0.0",
+      "source_version": "2.1.0",
       "deployed_version": "2.0.0",
-      "target_version": "2.0.0",
+      "target_version": "2.1.0",
       "production_observed_at": "2026-09-09",
       "downgrade_prohibited": true,
-      "release_state": "canonical_source_matches_production"
+      "release_state": "canonical_source_ahead_of_production_pending_deployment"
     },
     {
       "slug": "algq-document-library",
