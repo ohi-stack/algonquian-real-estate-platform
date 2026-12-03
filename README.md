@@ -182,6 +182,8 @@ Static validation does not replace activation, migration, permission, integratio
 
 ## Documentation
 
+- `docs/website-sitemap.md` and `config/sitemap-policy.json` — historical website route and public indexing proposal; use the newer operational shortcode registry and navigation contract for current route ownership. Excluding a route from indexing never replaces access control.
+
 - `docs/PRODUCTION-READINESS-STATUS.md` — August 22 readiness baseline and release evidence requirements.
 - `docs/PUBLIC-PLUGIN-PAGE-CONTENT-STATUS.md` — dated public route and content audit.
 
