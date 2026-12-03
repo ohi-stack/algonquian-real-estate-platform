@@ -1,627 +1,459 @@
-# Navigation Architecture — Enterprise Mega Menu and Footer
+# Navigation Architecture — Public Website, Mega Menu, Portals and Footer
 
 ## Purpose
 
-This document defines the current public navigation standard for AlgonquianRealEstate.com.
+This document defines the current public navigation standard for AlgonquianRealEstate.com and its relationship to the broader Algonquian Real Estate platform architecture.
 
-The navigation must organize the public website around six visitor-facing business areas while keeping authenticated operating systems separate from the public header. It must support property owners, acquisitions, investors and capital relationships, property services, the Algonquian Real Estate Technology Division, and company information.
+The WordPress WXR architecture contains **303 pages: 216 public and 87 protected/private**. The WXR is a route inventory and application architecture; it is not the public header menu.
 
-The approved model is a **6 × 6 enterprise mega menu**:
+The public website must keep customer-facing navigation simple while preserving access to seller, acquisition, investor/capital, service, technology, company and protected application workflows.
 
-- Exactly 6 primary desktop navigation items.
-- Up to 6 columns under each primary item.
-- No more than 6 primary links per column.
-- 4 structured footer columns.
-- One persistent primary conversion action: **Submit a Property**.
-- Responsive desktop, tablet, and mobile behavior.
+## Authoritative Header Standard
 
-## Primary Header Navigation
+The primary header contains exactly **6 primary areas**:
 
-1. Property Owners
-2. Acquisitions
-3. Investors & Capital
-4. Services
-5. Technology
-6. Company
+1. **Property Owners**
+2. **Acquisitions**
+3. **Investors & Capital**
+4. **Services**
+5. **Technology**
+6. **Company**
 
-### Header Utility Actions
+Each primary area may use a mega menu with up to 6 columns.
 
-Keep utility actions outside the six primary navigation items:
+### Header Utilities
+
+Utilities are separate from the six primary areas:
 
 - Search
 - Buyer Login
 - Client Portal
-- Contact
-- **Submit a Property**
+- Submit a Property
 
-`Submit a Property` is the primary gold CTA.
-
-On narrower desktop widths, secondary utility labels may collapse to accessible icons before the six primary navigation labels are compressed or allowed to overflow.
+Protected deal, funding, document, automation, plugin administration and housing-access application screens must not be exposed as ordinary public-header destinations.
 
 ---
 
 # 1. Property Owners
 
-**Primary URL:** `/property-owners/`
+Primary URL: `/property-owner-solutions/`
 
-The Property Owners menu is organized around the owner's situation rather than forcing every visitor directly into a sale.
+Recommended mega-menu groups:
 
-## Column 1 — Explore Your Options
-
-- Property Owner Overview
-- What Are My Options?
-- Request a Property Review
-- Property Options Consultation
-- Property Owner Resources
-- Property Owner FAQ
-
-## Column 2 — Sell a Property
-
+### Sell / Transition
 - Sell Your Property
-- Submit a Property
+- What Are My Options?
 - Sell As-Is
-- Direct Sale
-- Traditional Sale
-- Property Sale Readiness
-
-## Column 3 — Planning and Transitions
-
+- Seller Financing Options
 - Property Transition Planning
-- Legacy Conversation
-- Property Legacy Planning
-- Empty Nest Transition
-- Downsizing Support
-- Preparing for a Future Move
+- Submit a Property
 
-## Column 4 — Inherited and Estate Property
-
+### Life / Property Situations
 - Inherited Property Guidance
 - Estate Transition Assistance
-- Property Valuation Coordination
-- Clean-Out Coordination
-- Contractor Coordination
-- Property Sale Options
-
-## Column 5 — Senior Property Assistance
-
+- Empty Nest Transition Planning
 - Senior Property Assistance
-- Aging in Place
-- Maintenance Coordination
-- Future Property Planning
-- Selling When the Time Is Right
-- Request Assistance
+- Distressed Property Rescue
+- Property Legacy Planning
 
-## Column 6 — Stewardship and Property Care
-
+### Stewardship
 - Property Stewardship Services
-- Trusted Property Contact
-- Property Check-Ins
+- Essential Property Watch
+- Active Stewardship
+- Transition Support
 - Vacant Property Monitoring
+- Property Check-Ins
+
+### Owner Support
+- Vendor Coordination
+- Storm Inspections
 - Community Property Preservation
-- Stewardship Portal
+- Trusted Property Contact
+- Request Stewardship Service
 
-### Featured Panel
+### Housing Partnerships
+- Master-Lease Partnership
+- Housing Access Landlord Information
+- Property Qualification
+- Owner Documentation
+- Housing Assistance Cooperation
 
-**Helping Connecticut property owners find the right path forward.**
-
-Whether an owner is ready to sell, maintaining a property from a distance, managing an inherited home, or planning for the future, the first step should be a clear review of available options.
-
-**CTA:** Explore Property Owner Services
+### Featured Actions
+- Submit a Property
+- Request Service
+- Contact Property Team
 
 ---
 
 # 2. Acquisitions
 
-**Primary URL:** `/acquisitions/`
+Primary URL: `/investment-opportunities/`
 
-## Column 1 — Acquisition Overview
+Recommended mega-menu groups:
 
-- Acquisitions
+### Opportunities
+- Available Deals
+- Off-Market Properties
+- Multifamily
+- Mixed-Use
+- Commercial
+- Value-Add
+
+### Acquisition Criteria
 - Acquisition Criteria
-- Acquisition Process
-- How We Review Properties
-- Target Connecticut Markets
-- Acquisition FAQ
-
-## Column 2 — Submit Opportunities
-
 - Submit a Property
-- Submit a Deal
-- Broker Submissions
-- Wholesaler Submissions
-- Attorney and Estate Referrals
-- Referral Partners
+- Real Estate Acquisition
+- Property Underwriting
+- Deal Analysis
 
-## Column 3 — Property Types
-
-- Three-Family Properties
-- Small Multifamily
-- Residential Properties
-- Mixed-Use Properties
-- Commercial Properties
+### Development
+- Development Concepts
+- Residential
+- Multifamily
+- Mixed-Use
+- Adaptive Reuse
 - Development Sites
 
-## Column 4 — Opportunity Types
+### Deal Process
+- Property Submission
+- Qualification
+- Underwriting
+- Offer
+- Due Diligence
+- Closing
 
-- Off-Market Properties
-- Value-Add Properties
-- Distressed Properties
-- Vacant Properties
-- Underutilized Properties
-- Tired Landlord Opportunities
+### Partner Paths
+- Joint Ventures
+- Private Lending
+- Capital Partners
+- Buyer Network
 
-## Column 5 — Transaction Structures
-
-- Conventional Acquisition
-- Seller Financing
-- Joint Venture Acquisitions
-- Private Capital Acquisitions
-- Subject-To Opportunities
-- Flexible Transaction Structures
-
-## Column 6 — Underwriting and Due Diligence
-
-- Underwriting Overview
-- Maximum Allowable Offer
-- Property Due Diligence
-- Financial Review
-- Risk Review
-- Required Documents
-
-### Featured Panel
-
-**Disciplined acquisition. Clear underwriting. Long-term value.**
-
-**CTA:** View Acquisition Criteria
+### Featured Actions
+- Submit a Property
+- View Opportunities
+- Contact Acquisitions
 
 ---
 
 # 3. Investors & Capital
 
-**Primary URL:** `/investors/`
+Primary URL: `/investors/`
 
-## Column 1 — Investor Network
+Recommended mega-menu groups:
 
-- Investor Overview
-- Join the Investor Network
-- Investor Criteria
-- Connecticut Opportunities
-- Investor FAQ
-- Investor Disclosures
-
-## Column 2 — Buyers
-
-- Buyer Registration
-- Buyer Login
-- Buyer Dashboard
-- Available Deals
-- Buyer Marketplace
-- Buyer Profile
-
-## Column 3 — Private Capital
-
-- Private Lenders
-- Equity Partners
-- Joint Venture Partners
-- Capital Partner Network
-- Funding Relationships
-- Submit an Investor Profile
-
-## Column 4 — Deal Access
-
-- Deal Marketplace
-- Available Opportunities
+### Investor Network
+- Join Investor Network
+- How It Works
+- Investment Criteria
+- Buyer Network
 - Deal Packages
-- NDA Access
-- Submit Interest
-- Submit an Offer
+- Investor Resources
 
-## Column 5 — Investor Resources
+### Capital Partners
+- Private Lenders
+- Institutional Lenders
+- Joint Venture Equity
+- Funding Request
+- Lender Package
+- Contact Capital Team
 
-- How We Review Deals
-- Investor Readiness
-- Underwriting Standards
-- Deal Package Guide
-- Private Lending Guide
-- Joint Venture Guide
-
-## Column 6 — Lenders
-
-- Lender Overview
-- Lender Resources
+### Lender Resources
 - Company Overview
 - Business Plan
 - Acquisition Criteria
-- Request Documentation Access
+- Underwriting Standards
+- Source & Use of Funds
+- Risk Management
 
-### Featured Panel
+### Deal Access
+- Available Deals
+- Off-Market Properties
+- Marketplace
+- Buyer Login
+- Buyer Dashboard
 
-**Investment relationships built on documentation, disciplined underwriting, and clearly defined responsibilities.**
+### Documents / Disclosures
+- Document Request
+- Lender Document Library
+- Investor Disclosures
+- NDA Access
+- Frequently Asked Questions
 
-**CTA:** Join the Investor Network
+### Featured Actions
+- Join Investor Network
+- Request Lender Package
+- Buyer Login
 
 ---
 
 # 4. Services
 
-**Primary URL:** `/services/`
+Primary URL: `/services/`
 
-## Column 1 — Property Services
+Recommended mega-menu groups:
 
-- Services Overview
-- Request a Service Consultation
-- Submit a Service Request
-- Property Condition Review
-- Property Document Organization
-- Service FAQ
+### Real Estate Services
+- Real Estate Acquisition
+- Property Underwriting
+- Deal Analysis
+- Property Transition Support
+- Document Preparation
 
-## Column 2 — Property Stewardship
-
-- Property Stewardship Services
+### Property Stewardship
+- Property Stewardship
 - Essential Property Watch
 - Active Stewardship
-- Transition Stewardship
-- Stewardship Enrollment
-- Stewardship Portal
-
-## Column 3 — Property Monitoring
-
+- Transition Support
 - Property Check-Ins
-- Exterior Check-Ins
-- Authorized Interior Check-Ins
-- Photo and Condition Reports
-- Vacant Property Monitoring
-- Storm Property Reviews
 
-## Column 4 — Maintenance Coordination
+### Housing Access & Lease Support
+- Housing Access & Lease Support
+- How Housing Access Works
+- Apply for Housing Access
+- Rental Assistance Coordination
+- Housing Search Support
+- Housing Access Disclosures
 
-- Maintenance Coordination
-- Vendor Coordination
-- Contractor Coordination
-- Lawn and Exterior Oversight
-- Seasonal Property Reviews
-- Repair Scheduling
+### Landlord / Housing Partnerships
+- Landlord Partnership
+- Master-Lease Housing
+- Property Qualification
+- Assistance-Program Coordination
+- Housing Access FAQ
 
-## Column 5 — Property Transition Support
+### Technology Services
+- Technology Implementation
+- Workflow Automation
+- Custom Platform Setup
+- Consulting
 
-- Prepare a Property for Sale
-- Clean-Out Coordination
-- Repair Coordination
-- Market Readiness Review
-- Transition Planning
-- Sale Options Review
+### Featured Actions
+- Request a Service
+- Apply for Housing Access
+- Client Portal
 
-## Column 6 — Specialized Assistance
-
-- Trusted Property Contact
-- Senior Property Assistance
-- Property Rescue Services
-- Community Property Preservation
-- Open Space & Community Land Initiative
-- Property Legacy Planning
-
-### Initiative Link
-
-The **Open Space & Community Land Initiative** should point to the public open-space program route, currently represented by `/open-space-awareness/`. The initiative covers responsible identification, ownership/use research, awareness, preservation, community activation, and redevelopment evaluation for appropriate open-space and community-land parcels. It must not imply ownership, public-access rights, or development authority where those rights have not been verified.
-
-### Featured Panel
-
-**Property guidance, monitoring, stewardship, and community-land awareness delivered with clear professional boundaries.**
-
-**CTA:** Explore Services
+Housing Access is a private ARE service/workflow. It is not a government program, housing authority or guaranteed housing benefit. See `docs/ARE-HOUSING-ACCESS-PILOT.md` for the operating architecture.
 
 ---
 
 # 5. Technology
 
-**Primary URL:** `/technology/`
+Primary URL: `/technology/`
 
-## Column 1 — Technology Division
+Recommended mega-menu groups:
 
-- Technology Overview
-- ARE Technology Division
-- Technology Strategy
+### ARE Technology Division
+- Overview
+- Platform
+- Technology Infrastructure
 - Platform Architecture
-- Development Roadmap
-- Technology Contact
-
-## Column 2 — Platform
-
-- Algonquian Real Estate Platform
-- Platform Overview
 - Shared Services
-- Security and Permissions
-- System Health
-- Platform Documentation
+- API & Integrations
 
-## Column 3 — Acquisition Systems
+### Automation / Agents
+- Automation Infrastructure
+- Agent Infrastructure
+- Operational Event System
+- Human Approval & Control Framework
 
-- Algonquian Deal Intake
-- Algonquian Pipeline CRM
-- Algonquian MAO Engine
-- Algonquian Offer Generator
-- Deal Marketplace
-- Buyer Portal
+### Platform Operations
+- Data & Records Architecture
+- Security & Access Controls
+- Transaction Workflow
+- System Health & Monitoring
+- Platform Governance
 
-## Column 4 — Operations Systems
-
-- Funding Tracker
-- Automation Engine
-- Document Library
-- PDF and Signature Engine
-- Admin Command Center
-- Reporting and Analytics
-
-## Column 5 — Commerce and Products
-
-- Digital Store
-- Product Vault
-- WooCommerce Bridge
+### Products
+- Plugin Suite
 - Software Licensing
 - Digital Products
-- Customer Account
+- Custom Implementations
+- Automation Services
 
-## Column 6 — Guides and Documentation
+### Standards / Documentation
+- ARE Technology Standards
+- Platform Release & Production Standards
+- Documentation
+- Development Roadmap
+- Security
 
-- Plugin Library
-- Getting Started
-- User Guides
-- Administrator Guides
-- Technical Documentation
-- Troubleshooting
-
-### Featured Panel
-
-**A proprietary real estate operating platform supporting intake, underwriting, documentation, automation, commerce, and transaction oversight.**
-
-**CTA:** Explore the Platform
-
-### Public/Protected Boundary
-
-Technology product pages may describe protected systems publicly. Operational dashboards, CRM records, underwriting workspaces, document operations, automation queues, funding records, and Command Center administrative functions must remain capability-protected and should not be exposed as unrestricted public navigation targets.
+### Featured Actions
+- View Platform
+- View Plugin Suite
+- Contact ARE Technology
 
 ---
 
 # 6. Company
 
-**Primary URL:** `/about/`
+Primary URL: `/about/`
 
-## Column 1 — About Algonquian
+Recommended mega-menu groups:
 
-- About Algonquian Real Estate
-- Company Overview
-- Mission and Vision
-- Company Development History
-- Connecticut Focus
-- Land, Names & Living History
-
-`Land, Names & Living History` should point to `/land-names-living-history/` and remain a public-history and educational program. It should use documented sources, responsible attribution, verification states where appropriate, and must not claim to speak for any tribal nation.
-
-## Column 2 — Leadership
-
+### Company
+- About
+- Company
 - Leadership
-- Founder and Managing Member
-- Management Structure
-- Governance
-- Company Responsibilities
-- Contact Leadership
+- Company History
+- Mission and Vision
+- Operating Principles
 
-## Column 3 — Company Information
-
-- Legal Entity Overview
-- Company Status
-- Principal Office
-- Registered Agent
-- Company Documentation
-- Forms and Documents
-
-## Column 4 — Resources
-
-- Articles and Insights
-- Property Owner Resources
-- Investor Resources
-- Lender Resources
-- Frequently Asked Questions
-- News and Updates
-
-## Column 5 — Work With Us
-
-- Contact Algonquian Real Estate
+### Contact
+- General Inquiry
 - Property Inquiry
 - Investor Inquiry
 - Lender Inquiry
 - Vendor Inquiry
-- Partnership Inquiry
+- Media Inquiry
 
-## Column 6 — Legal and Compliance
+### Resources
+- Resources
+- Guides
+- Checklists
+- Templates
+- Connecticut Real Estate
+- FAQs
 
+### Help
+- Help Center
+- Getting Started
+- Troubleshooting
+- Technical Reference
+- Contact Support
+
+### Legal / Compliance
 - Privacy Policy
 - Terms of Use
-- Website Disclaimer
-- Professional Services Disclaimer
-- Investment Disclosures
-- Accessibility Statement
-
-### Featured Panel
-
-**A Connecticut real estate acquisition and technology company built around disciplined systems, responsible property relationships, and long-term growth.**
-
-**CTA:** About Algonquian Real Estate
-
----
-
-# Four-Column Footer
-
-The footer must remain selective rather than reproducing the entire mega menu.
-
-## Footer Column 1 — Company
-
-- Home
-- About Algonquian Real Estate
-- Leadership
-- Company Development History
-- Connecticut Focus
-- Land, Names & Living History
-- Technology Division
-- Contact
-
-## Footer Column 2 — Property Owners and Services
-
-- Property Owners
-- What Are My Options?
-- Sell Your Property
-- Submit a Property
-- Property Stewardship Services
-- Senior Property Assistance
-- Open Space & Community Land Initiative
-- Trusted Property Contact
-
-## Footer Column 3 — Investors and Platform
-
-- Acquisitions
-- Acquisition Criteria
-- Investor Network
-- Buyer Registration
-- Deal Marketplace
-- Technology Platform
-- Plugin Library
-- Digital Store
-
-## Footer Column 4 — Resources and Legal
-
-- Articles and Insights
-- Forms and Documents
-- Frequently Asked Questions
-- Privacy Policy
-- Terms of Use
-- Website Disclaimer
-- Investment Disclosures
-- Accessibility Statement
-
-## Footer Bottom Bar
-
-**Left:**
-
-`© 2026 Algonquian Real Estate LLC. All rights reserved.`
-
-**Center:**
-
-`Connecticut Real Estate Acquisition • Property Services • Technology Platform`
-
-**Right:**
-
-- Privacy
-- Terms
 - Accessibility
-- Contact
+- Fair Housing
+- Data Security
+- Record Retention
 
----
-
-# Mobile Navigation Standard
-
-Mobile navigation must use the same six primary sections as desktop.
-
-## Required first-tap behavior
-
-Tapping the hamburger control must immediately reveal the six primary navigation sections:
-
-1. Property Owners
-2. Acquisitions
-3. Investors & Capital
-4. Services
-5. Technology
-6. Company
-
-The user must **not** be required to tap a second generic `Menu` control before the six sections become visible.
-
-Each primary section then expands independently to show its column headings and links. Do not render all links as one continuously expanded list.
-
-When the mobile navigation closes:
-
-- Reset expanded submenu state as appropriate.
-- Restore focus to the hamburger control.
-- Keep `aria-expanded` values synchronized with visible state.
-
-### Mobile Utilities
-
-Keep these actions clearly available inside the mobile drawer:
-
-- Submit a Property
-- Buyer Login
+### Featured Actions
+- Contact ARE
 - Client Portal
-- Search
+- Learn About ARE
+
+---
+
+# Protected Application Architecture
+
+The following are application surfaces rather than public-header destinations:
+
+- Deal Operating System (`/dashboard/`, `/deals/`, `/pipeline/`, `/underwriting/`, `/offers/`)
+- Documents
+- Funding
+- Automation
+- Buyer Dashboard / Marketplace account
+- Property Stewardship Portal
+- Housing Access Portal
+- Account / authentication screens
+- Administrative Platform
+- Protected plugin interfaces
+
+Access must be controlled by authentication plus appropriate WordPress/application capabilities. A WordPress page being marked private is not, by itself, the complete authorization model for sensitive records.
+
+---
+
+# Housing Access Route Placement
+
+Recommended public service routes:
+
+- `/services/housing-access/`
+- `/services/housing-access/how-it-works/`
+- `/services/housing-access/apply/`
+- `/services/housing-access/rental-assistance/`
+- `/services/housing-access/housing-search/`
+- `/services/housing-access/landlords/`
+- `/services/housing-access/master-lease/`
+- `/services/housing-access/frequently-asked-questions/`
+- `/services/housing-access/disclosures/`
+
+Recommended contextual Property Owner route:
+
+- `/property-owner-solutions/master-lease-partnership/`
+
+Recommended protected routes:
+
+- `/housing-access-portal/`
+- `/housing-access-portal/application/`
+- `/housing-access-portal/documents/`
+- `/housing-access-portal/housing-search/`
+- `/housing-access-portal/property-matches/`
+- `/housing-access-portal/assistance/`
+- `/housing-access-portal/messages/`
+- `/housing-access-portal/lease/`
+
+These routes are architecture targets until implemented and tested.
+
+---
+
+# Footer Requirement
+
+The footer contains exactly **4 link columns**.
+
+## Column 1 — Company
+- About
+- Leadership
 - Contact
+- Mission and Vision
+- Operating Principles
+- Company Information
 
-`Submit a Property` remains the visually dominant CTA.
+## Column 2 — Property & Services
+- Property Owner Solutions
+- Sell Your Property
+- Property Stewardship
+- Housing Access & Lease Support
+- Acquisition Criteria
+- Submit a Property
 
----
+## Column 3 — Investors & Technology
+- Investor Network
+- Capital Partners
+- Buyer Login
+- ARE Technology Division
+- Plugin Suite
+- Documentation
 
-# Desktop and Tablet Responsive Standard
-
-The navigation must not overflow horizontally.
-
-Recommended behavior:
-
-- **1400px and wider:** full six-item primary navigation and text utility actions.
-- **1100–1399px:** preserve the six primary labels; collapse secondary utilities to accessible icons where needed.
-- **768–1099px:** compact primary navigation or tablet mega-menu treatment; utilities remain compact.
-- **Below 768px:** hamburger navigation with immediate six-section display and accordion submenus.
-
-Do not solve overflow by shrinking the primary navigation text to illegible sizes.
-
----
-
-# Mega-Menu Visual Standard
-
-Desktop mega menus should use:
-
-- Maximum content width around 1,440px.
-- Six equal-width columns where screen width permits.
-- Three-column fallback on smaller desktop/tablet layouts.
-- White or very light-gray panel background.
-- Dark navy headings.
-- Gold section accents.
-- Teal hover and active states.
-- Clear spacing or separators between columns.
-- Consistent link spacing.
-- Visible keyboard focus states.
-- One highlighted promotional panel per menu where practical.
-
-The navigation should remain visually consistent with the Algonquian Real Estate navy, gold, teal, white, and neutral interface system.
+## Column 4 — Support & Legal
+- Help Center
+- Resources
+- Client Portal
+- Privacy Policy
+- Terms of Use
+- Fair Housing
 
 ---
 
-# WordPress Implementation Notes
+# WordPress Implementation
 
-Recommended WordPress menu locations:
+Register the public menu and four footer locations:
 
 ```php
 register_nav_menus(
     array(
-        'algq_primary_menu'       => __( 'Algonquian Primary Mega Menu', 'algq-real-estate-platform' ),
-        'algq_utility_menu'       => __( 'Algonquian Utility Navigation', 'algq-real-estate-platform' ),
-        'algq_mobile_menu'        => __( 'Algonquian Mobile Navigation', 'algq-real-estate-platform' ),
-        'algq_footer_company'     => __( 'Footer Company Links', 'algq-real-estate-platform' ),
-        'algq_footer_property'    => __( 'Footer Property & Services Links', 'algq-real-estate-platform' ),
-        'algq_footer_investors'   => __( 'Footer Investor & Platform Links', 'algq-real-estate-platform' ),
-        'algq_footer_legal'       => __( 'Footer Resources & Legal Links', 'algq-real-estate-platform' ),
+        'algq_primary_menu' => __( 'Algonquian Primary Mega Menu', 'algq-real-estate-platform' ),
+        'algq_footer_company' => __( 'Footer Company Links', 'algq-real-estate-platform' ),
+        'algq_footer_services' => __( 'Footer Property & Services Links', 'algq-real-estate-platform' ),
+        'algq_footer_investors_technology' => __( 'Footer Investors & Technology Links', 'algq-real-estate-platform' ),
+        'algq_footer_support_legal' => __( 'Footer Support & Legal Links', 'algq-real-estate-platform' ),
     )
 );
 ```
 
-The active WordPress theme/header layer may own the actual menu renderer. The Platform repository should document and test the contract without assuming a shortcode exists unless that shortcode is actually registered in canonical source.
+Recommended shortcodes:
 
-Do **not** rely on undocumented or legacy `[algq_mega_menu]` / `[algq_footer_links]` shortcode names as production interfaces unless they are explicitly implemented and registered in the current Platform Plugin.
+```text
+[algq_mega_menu]
+[algq_footer_links]
+```
 
----
-
-# WPBakery Rule
-
-Where navigation-related public content is embedded in WPBakery content, use valid paired shortcode syntax:
+WPBakery placement must use valid shortcode syntax:
 
 ```text
 [vc_column_text]
-Content
+[algq_mega_menu]
 [/vc_column_text]
 ```
 
@@ -629,20 +461,53 @@ Never use `</vc_column_text>`.
 
 ---
 
+# Presentation Standard
+
+Use the ARE institutional interface system:
+
+- Deep navy foundation
+- ARE blue
+- Gold accents
+- Teal operational/status accents
+- White/light surfaces where appropriate
+- Responsive cards and navigation
+- Accessible focus states
+- `prefers-reduced-motion` support
+
+Mega menu:
+
+- Desktop: up to 6 columns
+- Tablet: 2–3 columns
+- Mobile: immediate hamburger opening; submenus expand on click
+
+Footer:
+
+- Desktop: 4 columns
+- Tablet: 2 columns
+- Mobile: 1 column
+
+---
+
 # Production Acceptance Criteria
 
-- Exactly six public primary header links are visible on desktop.
-- Primary labels are `Property Owners`, `Acquisitions`, `Investors & Capital`, `Services`, `Technology`, and `Company`.
-- Each primary menu supports no more than six content columns.
-- Each column contains no more than six primary links.
-- The footer contains exactly four structured columns.
-- `Submit a Property` remains a prominent conversion action on desktop and mobile.
-- Internal administrative routes are not exposed as unrestricted public navigation.
-- Buyer, client, document, funding, CRM, underwriting, offer, automation, and administrative routes enforce their required access controls.
-- Desktop navigation does not overflow at supported breakpoints.
-- Mobile hamburger first tap reveals the actual six-section menu immediately.
-- Mobile sections use accessible accordion behavior.
-- Keyboard navigation and visible focus states are supported.
-- Menu labels remain consistent across public pages and platform documentation.
-- WPBakery syntax is valid where used.
-- Open Space & Community Land and Land, Names & Living History are integrated without creating additional top-level navigation items.
+- Exactly 6 public primary areas: Property Owners, Acquisitions, Investors & Capital, Services, Technology, Company.
+- Search, Buyer Login, Client Portal and Submit a Property remain utilities.
+- Housing Access appears under Services, with owner/master-lease contextual links under Property Owners.
+- Protected application routes do not appear as ordinary public marketing destinations.
+- WXR route inventory remains broader than header navigation.
+- Mega menus support no more than 6 columns.
+- Footer contains exactly 4 structured columns.
+- Mobile hamburger opens immediately and nested submenus expand on click.
+- Public and protected paths are clearly separated.
+- WPBakery shortcode syntax is valid.
+- Styling is scoped and responsive.
+- Authorization is capability-based for sensitive application records.
+
+## Public Programs from the August Navigation Proposal
+
+Keep these links in their existing sections, not as extra top-level areas:
+
+- **Services → Specialized Assistance:** Open Space & Community Land Initiative (`/open-space-awareness/`). Describe the program without implying ownership, public access, or development authority that has not been verified.
+- **Company → About Algonquian:** Land, Names & Living History (`/land-names-living-history/`). Present it as an educational program grounded in attributed sources, without claiming to speak for any tribal nation.
+
+Verify that the public pages exist before placing either link in the live menu. No WordPress route or menu is changed by this document.
