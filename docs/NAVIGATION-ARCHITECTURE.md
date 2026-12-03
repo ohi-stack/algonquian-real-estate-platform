@@ -502,3 +502,12 @@ Footer:
 - WPBakery shortcode syntax is valid.
 - Styling is scoped and responsive.
 - Authorization is capability-based for sensitive application records.
+
+## Public Programs from the August Navigation Proposal
+
+Keep these links in their existing sections, not as extra top-level areas:
+
+- **Services → Specialized Assistance:** Open Space & Community Land Initiative (`/open-space-awareness/`). Describe the program without implying ownership, public access, or development authority that has not been verified.
+- **Company → About Algonquian:** Land, Names & Living History (`/land-names-living-history/`). Present it as an educational program grounded in attributed sources, without claiming to speak for any tribal nation.
+
+Verify that the public pages exist before placing either link in the live menu. No WordPress route or menu is changed by this document.
