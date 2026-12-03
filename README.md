@@ -25,6 +25,10 @@ Technology is infrastructure. It exists to improve lead generation, qualificatio
 
 See `docs/ARE-OPERATING-OBJECTIVE-2026-09-13.md` for the current operating objective, Stage 1 progression, authority model, human-control rules, and repository priorities.
 
+## Release Status
+
+**Development: production hardening. No Production Candidate has been approved.** A passing build does not replace staging, migration, access-control, and end-to-end acceptance. See the [dated production-readiness assessment](docs/PRODUCTION-READINESS-STATUS.md) and current source/deployment boundary below.
+
 ## Current Source and Production Boundary
 
 The canonical repository currently contains:
@@ -150,6 +154,9 @@ The GitHub Actions **WordPress Plugin Release Gate** verifies manifest integrity
 Static validation does not replace activation, migration, permission, integration, or end-to-end testing in a disposable or production-equivalent WordPress environment.
 
 ## Documentation
+
+- `docs/PRODUCTION-READINESS-STATUS.md` — August 22 readiness baseline and release evidence requirements.
+- `docs/PUBLIC-PLUGIN-PAGE-CONTENT-STATUS.md` — dated public route and content audit.
 
 - `docs/ARE-OPERATING-OBJECTIVE-2026-09-13.md` — current business objective, first-project progression, authority model, and repository priorities.
 - `docs/wordpress-installation-readiness.md` — mandatory installation and production acceptance matrix.
