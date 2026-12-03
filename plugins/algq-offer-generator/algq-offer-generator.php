@@ -4,8 +4,8 @@
  * Plugin URI: https://algonquianrealestate.com/plugin/offer-generator
  * Description: Creates versioned acquisition proposals and offers from approved deal and underwriting data, manages review and approval, and delegates document and PDF execution to Algonquian platform services.
  * Version: 2.1.0
- * Author: Onegodian | Algonquian Real Estate Technology Division
- * Author URI: https://algonquianrealestate.com
+ * Author: Algonquian Real Estate, LLC
+ * Author URI: https://algonquianrealestate.com/technology/
  * Text Domain: algq-offer-generator
  * Requires at least: 6.4
  * Requires PHP: 8.1

@@ -4,8 +4,8 @@
  * Plugin URI: https://algonquianrealestate.com
  * Description: Connects WooCommerce orders, subscriptions, refunds, and product access to controlled Algonquian Real Estate platform entitlements.
  * Version: 2.0.0
- * Author: Onegodian | Algonquian Real Estate
- * Author URI: https://algonquianrealestate.com
+ * Author: Algonquian Real Estate, LLC
+ * Author URI: https://algonquianrealestate.com/technology/
  * Text Domain: algq-woocommerce-bridge
  * Requires at least: 6.8
  * Requires PHP: 8.2

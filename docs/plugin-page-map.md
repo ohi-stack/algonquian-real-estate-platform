@@ -11,7 +11,7 @@ Each plugin card should include:
 - Logo
 - Plugin name
 - Version
-- By Onegodian
+- By Algonquian Real Estate, LLC
 - View Details
 - Getting Started
 - Documentation
@@ -78,3 +78,5 @@ Each plugin card should include:
 - /plugin/command-center/start
 - /plugin/command-center/docs
 - /dashboard
+
+Developer attribution uses the [ARE Technology Division](https://algonquianrealestate.com/technology/). Use the current manifest for versions and the operational shortcode registry for route ownership; archived route proposals must not overwrite existing links.

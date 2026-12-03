@@ -6,8 +6,8 @@
  * Version: 1.0.0
  * Requires at least: 6.8
  * Requires PHP: 8.2
- * Author: Onegodian | Algonquian Real Estate Technology Division
- * Author URI: https://algonquianrealestate.com/
+ * Author: Algonquian Real Estate, LLC
+ * Author URI: https://algonquianrealestate.com/technology/
  * Text Domain: algq-digital-products
  * Domain Path: /languages
  * License: Proprietary

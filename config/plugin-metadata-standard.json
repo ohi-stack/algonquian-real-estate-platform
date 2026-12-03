@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "effective_date": "2026-08-22",
+  "developer": {
+    "display_name": "Algonquian Real Estate, LLC",
+    "url": "https://algonquianrealestate.com/technology/"
+  },
+  "version_policy": {
+    "rule": "Every future release must compare greater than the version currently installed on the production site. A repository, package, or draft version may never be released if it would downgrade the live installation.",
+    "comparison": "semantic_version_greater_than_live_baseline"
+  },
+  "plugins": [
+    {
+      "slug": "algq-command-center",
+      "name": "Algonquian Admin Command Center"
+    },
+    {
+      "slug": "algq-automation-engine",
+      "name": "Algonquian Automation Engine"
+    },
+    {
+      "slug": "algq-buyer-portal",
+      "name": "Algonquian Buyer Portal"
+    },
+    {
+      "slug": "algq-deal-intake",
+      "name": "Algonquian Deal Intake"
+    },
+    {
+      "slug": "algq-deal-marketplace",
+      "name": "Algonquian Deal Marketplace"
+    },
+    {
+      "slug": "algq-digital-products",
+      "name": "Algonquian Digital Products"
+    },
+    {
+      "slug": "algq-digital-store",
+      "name": "Algonquian Digital Store"
+    },
+    {
+      "slug": "algq-document-library",
+      "name": "Algonquian Document Library"
+    },
+    {
+      "slug": "algq-funding-tracker",
+      "name": "Algonquian Funding Tracker"
+    },
+    {
+      "slug": "algq-mao-engine",
+      "name": "Algonquian MAO Engine"
+    },
+    {
+      "slug": "algonquian-navigation",
+      "name": "Algonquian Navigation"
+    },
+    {
+      "slug": "algq-offer-generator",
+      "name": "Algonquian Offer Generator"
+    },
+    {
+      "slug": "algq-pdf-signature",
+      "name": "Algonquian PDF & Signature Engine"
+    },
+    {
+      "slug": "algq-pipeline-crm",
+      "name": "Algonquian Pipeline CRM"
+    },
+    {
+      "slug": "algq-property-stewardship",
+      "name": "Algonquian Property Stewardship Services"
+    },
+    {
+      "slug": "algonquian-real-estate-platform",
+      "name": "Algonquian Real Estate Platform"
+    },
+    {
+      "slug": "algq-woocommerce-bridge",
+      "name": "ALGQ WooCommerce Bridge"
+    }
+  ],
+  "source_of_truth": {
+    "versions": "config/plugin-manifest.json",
+    "routes": "config/operational-page-shortcodes.json",
+    "note": "Existing Plugin URI headers are preserved pending route acceptance."
+  }
+}

@@ -6,7 +6,8 @@
  * Version: 1.2.0
  * Requires at least: 6.5
  * Requires PHP: 8.2
- * Author: Onegodian | Algonquian Real Estate Technology Division
+ * Author: Algonquian Real Estate, LLC
+ * Author URI: https://algonquianrealestate.com/technology/
  * Text Domain: algq-buyer-portal
  * License: GPL-2.0-or-later
  */

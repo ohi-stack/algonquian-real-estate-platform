@@ -6,7 +6,7 @@
  * Version: 2.0.0
  * Requires at least: 6.8
  * Requires PHP: 8.2
- * Author: Algonquian Real Estate Technology Division
+ * Author: Algonquian Real Estate, LLC
  * Author URI: https://algonquianrealestate.com/technology/
  * Text Domain: algq-document-library
  * Domain Path: /languages

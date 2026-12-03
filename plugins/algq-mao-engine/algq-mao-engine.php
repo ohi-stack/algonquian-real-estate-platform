@@ -4,8 +4,8 @@
  * Plugin URI: https://algonquianrealestate.com/plugin/mao-engine/
  * Description: Versioned acquisition underwriting, MAO calculations, seller-financing analysis, sensitivity analysis, approval controls, and platform integration.
  * Version: 2.1.0
- * Author: Onegodian | Algonquian Real Estate Technology Division
- * Author URI: https://algonquianrealestate.com/
+ * Author: Algonquian Real Estate, LLC
+ * Author URI: https://algonquianrealestate.com/technology/
  * Text Domain: algq-mao-engine
  * Domain Path: /languages
  * Requires at least: 6.5
