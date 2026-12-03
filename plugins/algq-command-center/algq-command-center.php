@@ -3,7 +3,7 @@
  * Plugin Name: Algonquian Admin Command Center
  * Plugin URI: https://algonquianrealestate.com
  * Description: Executive KPI dashboard, cross-plugin operational intelligence, platform health monitoring, audit visibility, secured reporting, administrative alerts, and system command controls for the Algonquian Real Estate Platform.
- * Version: 1.2.0
+ * Version: 1.3.0
  * Author: Onegodian
  * Author URI: https://algonquianrealestate.com
  * Text Domain: algq-command-center
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ALGQ_COMMAND_CENTER_VERSION', '1.2.0' );
+define( 'ALGQ_COMMAND_CENTER_VERSION', '1.3.0' );
 define( 'ALGQ_COMMAND_CENTER_FILE', __FILE__ );
 define( 'ALGQ_COMMAND_CENTER_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ALGQ_COMMAND_CENTER_URL', plugin_dir_url( __FILE__ ) );

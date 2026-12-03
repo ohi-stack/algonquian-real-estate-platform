@@ -7,6 +7,8 @@
 
 defined( 'ABSPATH' ) || exit;
 
+require_once ALGQ_PLATFORM_DIR . 'includes/class-admin-ui.php';
+
 final class ALGQ_Platform_Capabilities {
 	private const ACCESS_CONTROL_VERSION = '1.0.0';
 
@@ -118,6 +120,7 @@ final class ALGQ_Platform_Capabilities {
 		add_action( 'init', array( __CLASS__, 'reconcile' ), 1 );
 		add_action( 'template_redirect', array( __CLASS__, 'protect_current_request' ), 0 );
 		add_filter( 'pre_do_shortcode_tag', array( __CLASS__, 'protect_shortcode' ), 1, 4 );
+		ALGQ_Admin_UI::init();
 	}
 
 	public static function install(): void {
@@ -222,20 +225,21 @@ final class ALGQ_Platform_Capabilities {
 	 * Prevent a protected operational shortcode from becoming an authorization
 	 * bypass when embedded in an otherwise public page.
 	 *
-	 * @param string|false|null $return Short-circuit return value.
+	 * @param string|false $return Short-circuit return value.
 	 * @param string            $tag    Shortcode tag.
 	 * @param array|string      $attr   Shortcode attributes.
 	 * @param array             $m      Regex match data.
-	 * @return string|false|null
+	 * @return string|false
 	 */
 	public static function protect_shortcode( $return, string $tag, $attr, array $m ) {
 		unset( $attr, $m );
 
-		if ( null !== $return || ! isset( self::PROTECTED_SHORTCODES[ $tag ] ) ) {
+		if ( ! isset( self::PROTECTED_SHORTCODES[ $tag ] ) ) {
 			return $return;
 		}
 
 		$system = self::PROTECTED_SHORTCODES[ $tag ];
+		self::send_private_response_headers();
 		if ( self::can_access_system( $system ) ) {
 			return $return;
 		}
