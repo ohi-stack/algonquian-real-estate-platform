@@ -3,7 +3,7 @@
  * Plugin Name: Algonquian Deal Intake
  * Plugin URI: https://algonquianrealestate.com/algonquian-deal-intake/
  * Description: Production seller-lead and property-submission intake with consent evidence, duplicate review, lead scoring, protected submission artifacts, homeowner options, property review, and controlled Pipeline CRM handoff for Algonquian Real Estate LLC.
- * Version: 2.1.0
+ * Version: 2.1.1
  * Author: Algonquian Real Estate, LLC
  * Author URI: https://algonquianrealestate.com/technology/
  * Text Domain: algq-deal-intake
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ALGQ_DI_VERSION', '2.1.0' );
+define( 'ALGQ_DI_VERSION', '2.1.1' );
 define( 'ALGQ_DI_SCHEMA_VERSION', '2.0.0' );
 define( 'ALGQ_DI_FILE', __FILE__ );
 define( 'ALGQ_DI_DIR', plugin_dir_path( __FILE__ ) );

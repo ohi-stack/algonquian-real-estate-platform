@@ -88,12 +88,12 @@
         "algq-pipeline-crm"
       ],
       "expected_entry_file": "algq-deal-intake.php",
-      "source_version": "2.1.0",
+      "source_version": "2.1.1",
       "deployed_version": "2.1.0",
-      "target_version": "2.1.0",
+      "target_version": "2.1.1",
       "production_observed_at": "2026-09-09",
       "downgrade_prohibited": true,
-      "release_state": "canonical_source_matches_production"
+      "release_state": "canonical_source_ahead_of_production_pending_deployment"
     },
     {
       "slug": "algq-mao-engine",
