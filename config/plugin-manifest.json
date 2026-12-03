@@ -190,9 +190,9 @@
         "algonquian-real-estate-platform"
       ],
       "expected_entry_file": "algq-command-center.php",
-      "source_version": "1.2.0",
+      "source_version": "1.3.0",
       "deployed_version": "1.1.0",
-      "target_version": "1.2.0",
+      "target_version": "1.3.0",
       "production_observed_at": "2026-09-09",
       "downgrade_prohibited": true,
       "release_state": "canonical_source_ahead_of_production_pending_deployment"

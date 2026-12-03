@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- Adds the protected executive transaction shortcodes and reference panels.
+- Preserves existing Funding Track and administration screens.
+
 ## Unreleased
 
 - Added an ARE-branded Funding Track panel to the Admin Command Center dashboard.
