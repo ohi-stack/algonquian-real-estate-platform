@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Algonquian WooCommerce Bridge
- * Plugin URI: https://algonquianrealestate.com/algq-woocommerce-bridge/
+ * Plugin URI: https://algonquianrealestate.com
  * Description: Connects WooCommerce orders, subscriptions, refunds, and product access to controlled Algonquian Real Estate platform entitlements.
  * Version: 2.0.0
  * Author: Algonquian Real Estate, LLC
@@ -37,8 +37,8 @@ register_deactivation_hook( __FILE__, array( 'ALGQ_WCB_Activator', 'deactivate' 
 add_action(
     'before_woocommerce_init',
     static function (): void {
-        if ( class_exists( '\\Automattic\\WooCommerce\\Utilities\\FeaturesUtil' ) ) {
-            \\Automattic\\WooCommerce\\Utilities\\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+        if ( class_exists( '\Automattic\WooCommerce\Utilities\FeaturesUtil' ) ) {
+            \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
         }
     }
 );

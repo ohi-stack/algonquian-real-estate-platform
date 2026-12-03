@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: Algonquian Digital Store
- * Plugin URI: https://algonquianrealestate.com/algonquian-digital-store/
- * Description: Secure WooCommerce-backed catalog, checkout bridge, customer product vault, and entitlement events for Algonquian Real Estate digital products.
- * Version: 1.1.0
+ * Plugin URI: https://algonquianrealestate.com/technology/digital-store/
+ * Description: Secure WooCommerce-backed catalog, checkout bridge, customer product vault, entitlement events, and branded administrative commerce dashboard for Algonquian Real Estate digital products.
+ * Version: 1.2.0
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Author: Algonquian Real Estate, LLC
@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ALGQ_DIGITAL_STORE_VERSION', '1.1.0' );
+define( 'ALGQ_DIGITAL_STORE_VERSION', '1.2.0' );
 define( 'ALGQ_DIGITAL_STORE_FILE', __FILE__ );
 define( 'ALGQ_DIGITAL_STORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ALGQ_DIGITAL_STORE_URL', plugin_dir_url( __FILE__ ) );

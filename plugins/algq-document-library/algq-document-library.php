@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Algonquian Document Library
- * Plugin URI: https://algonquianrealestate.com/algonquian-document-library/
+ * Plugin URI: https://algonquianrealestate.com/technology/plugins/document-library/
  * Description: Secure institutional document repository, version control, access requests, protected downloads, and transaction package assembly for the Algonquian Real Estate platform.
  * Version: 2.0.0
  * Requires at least: 6.8

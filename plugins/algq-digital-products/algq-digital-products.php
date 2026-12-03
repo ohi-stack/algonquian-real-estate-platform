@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Algonquian Digital Products
- * Plugin URI: https://algonquianrealestate.com/algonquian-digital-products/
+ * Plugin URI: https://algonquianrealestate.com/technology/digital-products/
  * Description: Authoritative digital-product catalog, metadata, presentation, and WooCommerce product-linking module for the Algonquian Real Estate platform.
  * Version: 1.0.0
  * Requires at least: 6.8
