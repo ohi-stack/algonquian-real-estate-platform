@@ -130,6 +130,14 @@ Every independently installable plugin must include:
 - `prefers-reduced-motion` support for shared motion behavior.
 - No direct cross-plugin database writes where a Platform service contract exists.
 
+## Customer-Facing Communication Rule
+
+ARE systems may be organized internally around services, plugins, workflows, and canonical records, but public communication must begin with the customer's situation, question, problem, or desired outcome. Public pages, forms, shortcodes, FAQs, SEO content, automated messages, and customer-facing agent output must follow `docs/CUSTOMER-VOICE-AND-SEARCH-INTENT-STANDARD.md` and the machine-readable mapping in `config/customer-intent-map.json`.
+
+## Public Page Design Rule
+
+New and materially revised public WPBakery pages must use the canonical ARE institutional page family defined in `docs/ARE-PUBLIC-PAGE-STYLE-STANDARD.md`: full-width parallax hero, dark navy overlay, gold classification badge, large white headline, gold divider, customer-relevant lead statement, paired CTAs, operational cards, alternating white/light-neutral/deep-navy sections, restrained ARE gold/teal/blue accents, and a cinematic closing CTA. Page-specific content may change; the visual system should remain consistent.
+
 ## WPBakery Rule
 
 Generated WPBakery content must use:
