@@ -1,5 +1,7 @@
 # Algonquian Real Estate Website Sitemap
 
+> Historical route proposal. Use the September 13 [operational shortcode map](OPERATIONAL-PAGE-SHORTCODE-MAP.md) and [navigation contract](../config/public-navigation-6x6-2026-09-13.json) for route ownership. Do not deploy or import this proposal as the current sitemap.
+
 **Website:** AlgonquianRealEstate.com  
 **Organization:** Algonquian Real Estate LLC  
 **Classification:** Public website and protected operating-platform route specification  
