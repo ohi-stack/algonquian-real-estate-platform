@@ -94,6 +94,25 @@ Lead
 
 Agent and automation systems may research, classify, recommend, route, monitor, schedule, create administrative tasks, and execute previously authorized actions. Human leadership retains final authority over negotiated terms, binding offers, contracts, signatures, legal decisions, financing approval, capital commitments, funds movement, acquisition/disposition approval, and closing authorization.
 
+## Human Execution and First-Deal Staffing
+
+The platform supports human transaction execution; it does not replace professional or executive authority.
+
+ARE's first-deal staffing standard uses a low-fixed-overhead operating bench:
+
+1. Connecticut Real Estate Attorney — outside counsel / transaction-based.
+2. Bookkeeper / CPA — fractional financial control.
+3. Acquisition & Lead Manager — first recurring operating hire.
+4. Contractor / Rehab Estimator — project-based property diligence.
+5. Capital & Lending Specialist — relationship/deal-based financing support.
+
+Founder / authorized leadership retains final approval over acquisitions, negotiated terms, contractual commitments, financing decisions, capital deployment, and closing decisions unless authority is separately documented.
+
+See:
+
+- `docs/FIRST-DEAL-STAFFING-PLAN.md` — role responsibilities, engagement sequence, budget controls, KPIs, authority boundaries, and next hiring tier.
+- `config/first-deal-staffing.json` — machine-readable staffing and authority map for Command Center, agent, and workflow integration.
+
 ## Shared Production Standards
 
 Every independently installable plugin must include:
