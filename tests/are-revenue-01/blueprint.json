@@ -1,0 +1,1 @@
+{"preferredVersions":{"php":"8.2","wp":"6.8"},"steps":[{"step":"runPHP","code":"<?php require '/wordpress/wp-load.php'; require '/wordpress/wp-content/plugins/algq-customer-workflows/algq-customer-workflows.php'; ALGQ_Customer_Workflows::register(); require '/tests/fixture.php';"}]}

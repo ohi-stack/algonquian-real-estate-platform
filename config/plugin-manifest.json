@@ -316,6 +316,23 @@
       "production_observed_at": "2026-09-09",
       "downgrade_prohibited": true,
       "release_state": "production_ahead_of_canonical_source_reconciliation_required"
+    },
+    {
+      "slug": "algq-customer-workflows",
+      "name": "Algonquian Customer Workflows",
+      "authority": "Customer route adapter and prospective service inquiries only; never owns deal, buyer, stewardship client, visit, order or payment records",
+      "required": false,
+      "depends_on": [
+        "algq-deal-intake",
+        "algq-buyer-portal",
+        "algq-property-stewardship"
+      ],
+      "expected_entry_file": "algq-customer-workflows.php",
+      "source_version": "1.0.0",
+      "deployed_version": null,
+      "target_version": "1.0.0",
+      "downgrade_prohibited": true,
+      "release_state": "staging_candidate_not_deployed"
     }
   ],
   "release_order": [
@@ -336,7 +353,8 @@
     "algq-digital-products",
     "algq-digital-store",
     "algq-woocommerce-bridge",
-    "algq-property-stewardship"
+    "algq-property-stewardship",
+    "algq-customer-workflows"
   ],
   "release_requirements": {
     "required_files": [

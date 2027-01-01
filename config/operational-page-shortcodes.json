@@ -517,6 +517,15 @@
       "shortcode": "[algq_store_checkout]",
       "access": "mixed_woocommerce_checkout",
       "status": "confirmed_registered_in_main"
+    },
+    {
+      "route": "/property-services/property-service-request/",
+      "title": "Submit a Service Request",
+      "plugin": "algq-customer-workflows",
+      "shortcode": "[algq_customer_service_request]",
+      "access": "public",
+      "status": "confirmed_registered_in_main_not_observed_live",
+      "notes": "ARE-REVENUE-01 candidate: existing nested request page preferred; flat alias supported. Prospective service inquiries only. Staging acceptance and exact installed-source reconciliation required."
     }
   ],
   "not_page_shortcode_owners": {
