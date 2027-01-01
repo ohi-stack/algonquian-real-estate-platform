@@ -22,3 +22,5 @@ jobs:
           node-version: '24'
       - name: WordPress 6.8 / PHP 8.2 isolated acceptance
         run: bash tests/are-revenue-01/run.sh
+      - name: Native HTTP route and inquiry submission smoke tests
+        run: bash tests/are-revenue-01/run-http.sh
