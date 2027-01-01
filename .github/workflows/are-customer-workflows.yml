@@ -1,0 +1,26 @@
+name: ARE customer workflow acceptance
+on:
+  pull_request:
+    paths:
+      - 'plugins/algq-customer-workflows/**'
+      - 'plugins/algq-property-stewardship/**'
+      - 'plugins/algq-deal-intake/**'
+      - 'plugins/algq-buyer-portal/**'
+      - 'tests/are-revenue-01/**'
+      - '.github/workflows/are-customer-workflows.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  wordpress-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: WordPress 6.8 / PHP 8.2 isolated acceptance
+        run: bash tests/are-revenue-01/run.sh
+      - name: Native HTTP route and inquiry submission smoke tests
+        run: bash tests/are-revenue-01/run-http.sh
